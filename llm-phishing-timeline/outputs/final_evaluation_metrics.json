@@ -1,0 +1,53 @@
+{
+  "test_set_size": 150,
+  "train_set_size": 350,
+  "rule_baseline": {
+    "accuracy": 0.5267
+  },
+  "ml_baseline": {
+    "ml_accuracy": 0.92,
+    "ml_precision": 0.8933,
+    "ml_recall": 0.9437,
+    "ml_f1": 0.9178,
+    "confusion_matrix_labels": [
+      "phishing",
+      "legitimate"
+    ],
+    "confusion_matrix": [
+      [
+        67,
+        4
+      ],
+      [
+        8,
+        71
+      ]
+    ],
+    "train_size": 150
+  },
+  "llm": {
+    "total_analyzed": 150,
+    "valid_predictions": 150,
+    "parse_error_count": 0,
+    "llm_accuracy": 0.9133,
+    "llm_precision": 0.9265,
+    "llm_recall": 0.8873,
+    "llm_f1": 0.9065,
+    "confusion_matrix_labels": [
+      "phishing",
+      "legitimate"
+    ],
+    "confusion_matrix": [
+      [
+        63,
+        8
+      ],
+      [
+        5,
+        74
+      ]
+    ]
+  },
+  "incident_count": 14,
+  "total_phishing_analyzed": 243
+}

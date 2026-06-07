@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Final Project Dashboard — LLM-Assisted Phishing Analysis</title>
+  <style>
+    :root { font-family: Arial, Helvetica, sans-serif; background: #f8fafc; color: #0f172a; }
+    body { margin: 0; background: #f8fafc; }
+    header { padding: 28px 32px 18px; border-bottom: 1px solid #dbe3ef; background: #ffffff; }
+    h1 { margin: 0 0 6px; font-size: 26px; }
+    h2 { margin: 0 0 16px; font-size: 17px; }
+    p { margin: 0; color: #475569; line-height: 1.5; }
+    main { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; padding: 22px 32px 36px; }
+    .metrics { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(4, minmax(120px, 1fr)); gap: 14px; }
+    .metric-card, .panel { background: #ffffff; border: 1px solid #dbe3ef; border-radius: 8px; box-shadow: 0 1px 2px rgba(15,23,42,0.04); }
+    .metric-card { padding: 16px; }
+    .metric-label { color: #64748b; font-size: 13px; margin-bottom: 8px; }
+    .metric-value { font-size: 28px; font-weight: 700; }
+    .panel { padding: 18px; }
+    .wide { grid-column: 1 / -1; }
+    .bar-row { display: grid; grid-template-columns: 180px 1fr 110px; align-items: center; gap: 12px; margin: 12px 0; }
+    .bar-label { font-weight: 600; font-size: 13px; }
+    .bar-track { height: 18px; overflow: hidden; border-radius: 5px; background: #e2e8f0; }
+    .bar-fill { height: 100%; min-width: 2px; }
+    .bar-value { color: #475569; text-align: right; font-size: 13px; }
+    table { width: 100%; border-collapse: collapse; font-size: 14px; }
+    th, td { padding: 10px; border-bottom: 1px solid #e2e8f0; text-align: left; vertical-align: top; }
+    th { color: #334155; background: #f8fafc; font-weight: 700; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Final Project Dashboard — LLM-Assisted Phishing Incident Timeline Reconstruction</h1>
+    <p>Comparing Rule-based, ML (TF-IDF + LR), and LLM (Claude Haiku) on 150-email test set. LLM analyzed all 500 emails for incident reconstruction.</p>
+  </header>
+  <main>
+    <section class="metrics">
+      
+        <div class="metric-card">
+          <div class="metric-label">Rows</div>
+          <div class="metric-value">500</div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-label">LLM Accuracy</div>
+          <div class="metric-value">0.913</div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-label">LLM Recall</div>
+          <div class="metric-value">0.887</div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-label">LLM F1</div>
+          <div class="metric-value">0.906</div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-label">Incidents Found</div>
+          <div class="metric-value">13.000</div>
+        </div>
+        
+    </section>
+    
+    <section class="panel wide">
+      <h2>Three-Method Comparison (Test Set: 150 emails)</h2>
+      <table>
+        <thead><tr><th>Method</th><th>Accuracy</th><th>Precision</th><th>Recall</th><th>F1</th></tr></thead>
+        <tbody><tr><td><strong>Rule Baseline</strong></td><td>0.5267</td><td>—</td><td>—</td><td>—</td></tr><tr><td><strong>ML (TF-IDF + LR)</strong></td><td>0.9200</td><td>0.8933</td><td>0.9437</td><td>0.9178</td></tr><tr><td><strong>LLM (Claude Haiku)</strong></td><td>0.9133</td><td>0.9265</td><td>0.8873</td><td>0.9065</td></tr></tbody>
+      </table>
+    </section>
+    
+    
+    <section class="panel">
+      <h2>LLM Prediction Distribution (500 emails)</h2>
+      
+            <div class="bar-row">
+              <div class="bar-label">phishing</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 48.6%; background: #dc2626;"></div>
+              </div>
+              <div class="bar-value">243 (48.6%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">legitimate</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 51.2%; background: #059669;"></div>
+              </div>
+              <div class="bar-value">256 (51.2%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">unknown</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 0.2%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">1 (0.2%)</div>
+            </div>
+            
+    </section>
+    
+    
+    <section class="panel">
+      <h2>ML Prediction Distribution (test set)</h2>
+      
+            <div class="bar-row">
+              <div class="bar-label">phishing</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 50.0%; background: #dc2626;"></div>
+              </div>
+              <div class="bar-value">75 (50.0%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">legitimate</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 50.0%; background: #059669;"></div>
+              </div>
+              <div class="bar-value">75 (50.0%)</div>
+            </div>
+            
+    </section>
+    
+    
+    <section class="panel">
+      <h2>Phishing Attack Intent Distribution</h2>
+      
+            <div class="bar-row">
+              <div class="bar-label">credential theft / malware delivery</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 40.3%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">98 (40.3%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">credential theft / account takeover</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 17.7%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">43 (17.7%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">malware delivery / credential theft</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 14.8%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">36 (14.8%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">credential theft / invoice fraud</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 9.9%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">24 (9.9%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">malware delivery</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 7.8%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">19 (7.8%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">credential theft</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 4.1%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">10 (4.1%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">credential theft / financial fraud</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 1.6%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">4 (1.6%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">credential theft / investment fraud</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 0.8%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">2 (0.8%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">credential theft / account takeover / fraud</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 0.8%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">2 (0.8%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">malware delivery / credential theft / invoice fraud</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 0.4%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">1 (0.4%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">credential theft / unknown</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 0.4%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">1 (0.4%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">unknown</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 0.4%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">1 (0.4%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">credential theft / lead generation fraud</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 0.4%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">1 (0.4%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">credential theft / investment fraud / pump-and-dump scheme</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 0.4%; background: #64748b;"></div>
+              </div>
+              <div class="bar-value">1 (0.4%)</div>
+            </div>
+            
+    </section>
+    
+    
+    <section class="panel wide">
+      <h2>Incident Records (13 Attack Campaigns Identified)</h2>
+      <table>
+        <thead>
+          <tr><th>Incident ID</th><th>Attack Intent</th><th>Emails</th><th>Avg Risk</th><th>Max Risk</th></tr>
+        </thead>
+        <tbody><tr><td><strong>INC-001</strong></td><td>credential theft / malware delivery</td><td>134</td><td>80.9</td><td>99</td></tr><tr><td><strong>INC-003</strong></td><td>account takeover / credential theft</td><td>43</td><td>80.3</td><td>99</td></tr><tr><td><strong>INC-005</strong></td><td>credential theft / invoice fraud</td><td>24</td><td>83.0</td><td>98</td></tr><tr><td><strong>INC-007</strong></td><td>malware delivery</td><td>19</td><td>77.5</td><td>95</td></tr><tr><td><strong>INC-008</strong></td><td>credential theft</td><td>10</td><td>83.8</td><td>95</td></tr><tr><td><strong>INC-002</strong></td><td>credential theft / financial fraud</td><td>4</td><td>85.8</td><td>98</td></tr><tr><td><strong>INC-009</strong></td><td>credential theft / investment fraud</td><td>2</td><td>85.0</td><td>85</td></tr><tr><td><strong>INC-011</strong></td><td>account takeover / credential theft / fraud</td><td>2</td><td>96.5</td><td>98</td></tr><tr><td><strong>INC-004</strong></td><td>credential theft / invoice fraud / malware delivery</td><td>1</td><td>85.0</td><td>85</td></tr><tr><td><strong>INC-006</strong></td><td>credential theft / unknown</td><td>1</td><td>72.0</td><td>72</td></tr><tr><td><strong>INC-010</strong></td><td>unknown</td><td>1</td><td>75.0</td><td>75</td></tr><tr><td><strong>INC-012</strong></td><td>credential theft / lead generation fraud</td><td>1</td><td>72.0</td><td>72</td></tr><tr><td><strong>INC-013</strong></td><td>credential theft / investment fraud / pump-and-dump scheme</td><td>1</td><td>92.0</td><td>92</td></tr></tbody>
+      </table>
+    </section>
+    
+  </main>
+</body>
+</html>

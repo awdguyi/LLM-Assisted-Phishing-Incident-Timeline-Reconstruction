@@ -1,0 +1,769 @@
+[
+  {
+    "incident_id": "INC-001",
+    "attack_intent": "credential theft / malware delivery",
+    "email_count": 134,
+    "email_ids": [
+      2,
+      4,
+      6,
+      9,
+      11,
+      25,
+      28,
+      29,
+      34,
+      38,
+      39,
+      42,
+      45,
+      47,
+      50,
+      51,
+      52,
+      57,
+      58,
+      59,
+      60,
+      66,
+      68,
+      69,
+      75,
+      86,
+      87,
+      94,
+      98,
+      103,
+      104,
+      106,
+      110,
+      111,
+      116,
+      119,
+      120,
+      122,
+      124,
+      126,
+      129,
+      131,
+      133,
+      147,
+      154,
+      160,
+      168,
+      170,
+      171,
+      172,
+      178,
+      182,
+      189,
+      190,
+      198,
+      199,
+      203,
+      205,
+      206,
+      207,
+      216,
+      218,
+      225,
+      234,
+      242,
+      244,
+      248,
+      250,
+      257,
+      265,
+      266,
+      270,
+      272,
+      273,
+      280,
+      284,
+      296,
+      302,
+      304,
+      305,
+      310,
+      315,
+      318,
+      323,
+      325,
+      329,
+      331,
+      333,
+      335,
+      336,
+      340,
+      341,
+      346,
+      353,
+      356,
+      359,
+      360,
+      363,
+      366,
+      373,
+      378,
+      379,
+      380,
+      381,
+      388,
+      390,
+      394,
+      397,
+      399,
+      401,
+      412,
+      419,
+      421,
+      424,
+      426,
+      427,
+      438,
+      439,
+      441,
+      444,
+      451,
+      452,
+      460,
+      461,
+      467,
+      470,
+      473,
+      480,
+      482,
+      489,
+      494,
+      495,
+      496,
+      499
+    ],
+    "avg_risk_score": 80.9,
+    "max_risk_score": 99.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Offers prescription drugs with enticing language ('fast and cheap', 'unbeatable prices', 'obtain it now')"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "Repeated exclamation marks and urgent calls-to-action to drive immediate engagement"
+      },
+      {
+        "stage": "malicious action",
+        "evidence": "Likely contains hidden malicious links or redirects to compromise systems; unsubscribe option is social engineering tactic"
+      },
+      {
+        "stage": "social engineering",
+        "evidence": "Request to 'forward this email to all your friends' to amplify distribution and create false legitimacy through social proof"
+      },
+      {
+        "stage": "benign communication",
+        "evidence": "Fake unsubscribe link at bottom to appear legitimate, though this is a common phishing tactic"
+      },
+      {
+        "stage": "obfuscation",
+        "evidence": "Random word list at end ('aegean attendant conservation...') appears to be keyword stuffing to bypass spam detection"
+      },
+      {
+        "stage": "credential request",
+        "evidence": "'Change your mail preferences' link typically used to harvest email credentials or trigger malware download"
+      },
+      {
+        "stage": "credential request / malicious action",
+        "evidence": "Multiple suspicious links to 'http://www.computron-me.com' embedded throughout, requesting users to visit website and contact via email (dealers@emirates.net.ae, customerservice@computron-me.com)"
+      },
+      {
+        "stage": "evasion",
+        "evidence": "Random word padding and garbage text used to evade spam filters and analysis"
+      }
+    ],
+    "top_indicators": [
+      "Unsolicited pharmaceutical offer - common spam/phishing vector",
+      "Incoherent random text ('abram minima centrifugate', 'mimicked mustard coercible beach') - typical spam obfuscation to evade filters",
+      "Excessive exclamation marks and hyperbolic promises - classic phishing copywriting",
+      "Poor grammar and construction - hallmark of mass phishing campaigns",
+      "False unsubscribe offer - social engineering to appear legitimate while harvesting engagement",
+      "No legitimate sender information or context",
+      "Unusual spacing in text (periods between words) - obfuscation tactic",
+      "Suspicious domain name 'stopsendingresumes.net' - uncommonly named for legitimate recruiter",
+      "Generic job seeker targeting language - mass phishing campaign signature",
+      "No legitimate company branding or professional email signature"
+    ]
+  },
+  {
+    "incident_id": "INC-003",
+    "attack_intent": "account takeover / credential theft",
+    "email_count": 43,
+    "email_ids": [
+      8,
+      12,
+      14,
+      18,
+      46,
+      53,
+      55,
+      81,
+      100,
+      101,
+      114,
+      121,
+      128,
+      136,
+      138,
+      151,
+      152,
+      153,
+      161,
+      175,
+      186,
+      188,
+      196,
+      208,
+      212,
+      232,
+      239,
+      246,
+      247,
+      264,
+      295,
+      309,
+      328,
+      371,
+      386,
+      400,
+      411,
+      415,
+      428,
+      435,
+      454,
+      484,
+      485
+    ],
+    "avg_risk_score": 80.3,
+    "max_risk_score": 99.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Contact claim: 'I got your contact through the international web directory' and presentation of large unclaimed funds ($35M) as opportunity"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "'banking law here stipulates that if such money remains unclaimed for six years, it will be forfeited' and 'I suggest you get back to me as soon as possible'"
+      },
+      {
+        "stage": "credential request",
+        "evidence": "Request to 'stand as next of kin' and 'provide either an existing bank account or to set up a new bank a/c immediately to receive this fund'"
+      },
+      {
+        "stage": "malicious action",
+        "evidence": "Once account details provided, funds would be transferred to attacker-controlled account or personal information would be used for identity theft"
+      },
+      {
+        "stage": "incentive offer",
+        "evidence": "Promise of 15% commission ($825,000) and future business partnership to motivate compliance"
+      },
+      {
+        "stage": "social engineering",
+        "evidence": "'You are under no obligations' statement designed to lower recipient's guard and encourage compliance"
+      },
+      {
+        "stage": "benign communication",
+        "evidence": "Superficially legitimate business course offering with detailed methodology and testimonials"
+      }
+    ],
+    "top_indicators": [
+      "Classic Nigerian 419 scam format with all hallmarks",
+      "Unsolicited contact from unknown 'bank manager' claiming access to deceased person's funds",
+      "Request for recipient to act as 'next of kin' - obvious impersonation request",
+      "Demand for banking credentials/account information",
+      "Promise of large financial reward (40% commission) for minimal effort",
+      "Claim transaction is '100% risk free' - red flag phrase",
+      "Poor grammar and spelling errors throughout ('regrads', 'responce')",
+      "Vague claims about 'trusted colleagues' and anonymous partners",
+      "Request to provide bank account 'even an empty a/c can also serve' - indicates any account acceptable for fraud",
+      "Attachment of 'family picture' as false credibility - likely malware or phishing vector"
+    ]
+  },
+  {
+    "incident_id": "INC-005",
+    "attack_intent": "credential theft / invoice fraud",
+    "email_count": 24,
+    "email_ids": [
+      40,
+      56,
+      65,
+      82,
+      84,
+      118,
+      132,
+      135,
+      139,
+      142,
+      148,
+      158,
+      204,
+      223,
+      224,
+      259,
+      268,
+      327,
+      339,
+      349,
+      365,
+      458,
+      462,
+      463
+    ],
+    "avg_risk_score": 83.0,
+    "max_risk_score": 98.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Unsolicited stock promotion email with urgency: 'jump on board while this stock is below $1' and '10 days target price: $1.25'"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "Time-sensitive language: 'breaking news', 'hot issue', 'significant short term trading benefits in next few days', 'watch out for it'"
+      },
+      {
+        "stage": "malicious action",
+        "evidence": "Disclosure reveals paid promotion: 'This newsletter was paid $25000 from third party to send this report' with admitted conflict of interest and stock holdings"
+      },
+      {
+        "stage": "credential request",
+        "evidence": "Requests full names, address, and personal information to 'prepare necessary documents' positioning recipient as owner"
+      },
+      {
+        "stage": "credential request / malicious action",
+        "evidence": "Implied next step: recipient would contact sender or click link to 'learn more,' exposing them to phishing page or credential harvest"
+      }
+    ],
+    "top_indicators": [
+      "Unsolicited bulk stock promotion email",
+      "Paid third-party promotional content ($25,000 disclosed)",
+      "Admitted conflict of interest - sender owns shares in promoted company",
+      "Time-sensitive urgency pressure with specific price targets",
+      "Generic greeting 'breaking news' format typical of spam campaigns",
+      "Excessive legal disclaimers attempting to evade securities regulations",
+      "Obfuscation at end with random word strings (Dante, earthenware, serpens, etc.) - signature of spam/phishing emails",
+      "Repeated forward-looking statements disclaimers indicating unregistered investment advice",
+      "Sender explicitly states they may sell shares at any time despite positive statements",
+      "Classic Nigerian prince/advance-fee fraud scheme"
+    ]
+  },
+  {
+    "incident_id": "INC-007",
+    "attack_intent": "malware delivery",
+    "email_count": 19,
+    "email_ids": [
+      48,
+      78,
+      97,
+      137,
+      162,
+      163,
+      202,
+      220,
+      231,
+      254,
+      262,
+      288,
+      357,
+      361,
+      376,
+      417,
+      420,
+      447,
+      456
+    ],
+    "avg_risk_score": 77.5,
+    "max_risk_score": 95.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Promotional language advertising 'cheap oem soft shipping worldwide' to entice users into engaging with the message"
+      },
+      {
+        "stage": "malicious action",
+        "evidence": "Reference to unspecified software 'everyone's using' with cryptic messaging suggesting hidden payload or social engineering tactics"
+      },
+      {
+        "stage": "credential request",
+        "evidence": "Alternative contact provided (130@95951.com) for 'more information,' potentially to collect victim details"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "Time-limited offer: 'Order by September 21, 2002' creates artificial deadline"
+      },
+      {
+        "stage": "obfuscation",
+        "evidence": "Random word padding at end ('allotropic begrudge canopy bucharest...') to bypass spam filters and appear legitimate"
+      }
+    ],
+    "top_indicators": [
+      "Unsolicited promotional spam with vague product description",
+      "Unusual phrasing and grammar ('don't be a fuddy-duddy') suggesting non-native sender or obfuscation",
+      "Cryptic Latin reference ('deus ex machina') potentially masking malicious intent",
+      "Pressure to use unspecified software without legitimate context",
+      "Cheap OEM software is common vector for malware distribution",
+      "No sender identification, contact information, or legitimate business context",
+      "Random philosophical language used as distraction or obfuscation technique",
+      "Deceptive subject line with promotional bait",
+      "Nonsensical text with patterns suggesting obfuscation or encoding",
+      "Multiple suspicious domain/subdomain-like strings separated by dots"
+    ]
+  },
+  {
+    "incident_id": "INC-008",
+    "attack_intent": "credential theft",
+    "email_count": 10,
+    "email_ids": [
+      117,
+      164,
+      174,
+      179,
+      238,
+      240,
+      306,
+      321,
+      332,
+      481
+    ],
+    "avg_risk_score": 83.8,
+    "max_risk_score": 95.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Subject line mentions 'interest rates are still low' - common financial phishing lure"
+      },
+      {
+        "stage": "obfuscation",
+        "evidence": "Email body contains massive amounts of random dictionary words designed to evade spam filters and content-based detection systems"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "Reference to 'limited time opportunity' and 'solid new homes in 24 hours' creates false urgency"
+      },
+      {
+        "stage": "credential request",
+        "evidence": "Directs recipient to visit website and complete 'post approval form' - likely designed to harvest personal/financial information"
+      },
+      {
+        "stage": "malicious action",
+        "evidence": "Suspicious URL 'www.lend-bloxz.com/r.php' with obfuscated redirect parameter"
+      }
+    ],
+    "top_indicators": [
+      "Obfuscated email content with random word injection - classic spam/phishing evasion technique",
+      "Subject line uses common financial scam topic ('interest rates')",
+      "Email domain appears spoofed ('i . nterest r @ tes' with spaces and symbols to bypass filters)",
+      "No legitimate business content - purely obfuscation payload",
+      "Typical pattern of machine-generated gibberish used in mass phishing campaigns",
+      "No clear call-to-action visible (hidden beneath obfuscation or in link)",
+      "Random proper nouns, technical terms, and words scattered throughout suggest automated word-salad generation",
+      "Unsolicited financial offer with unrealistic terms",
+      "No credit check claim - highly suspicious for legitimate lender",
+      "Pre-approval without any application process"
+    ]
+  },
+  {
+    "incident_id": "INC-002",
+    "attack_intent": "credential theft / financial fraud",
+    "email_count": 4,
+    "email_ids": [
+      5,
+      227,
+      486,
+      500
+    ],
+    "avg_risk_score": 85.8,
+    "max_risk_score": 98.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Emotional appeal: 'daughter of deceased businessman' with large inheritance claim of $5 million USD"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "'the time is not in our favor' and 'I hope everything goes quickly' - artificial time pressure to bypass rational decision-making"
+      },
+      {
+        "stage": "credential request",
+        "evidence": "Requesting recipient agreement to share bank details and documents; requesting personal information and financial participation"
+      },
+      {
+        "stage": "malicious action",
+        "evidence": "Soliciting money for 'transaction expenses' (advance-fee fraud); requesting international wire transfers and personal banking details"
+      },
+      {
+        "stage": "financial fraud",
+        "evidence": "Requests $19.95 payment via check/money order with vague promise of database access and future opportunities"
+      }
+    ],
+    "top_indicators": [
+      "Classic 'Nigerian Prince' / advance-fee fraud pattern",
+      "Deceased wealthy relative narrative with sudden inheritance claim",
+      "Request for foreign partner to facilitate money transfer",
+      "Promise of excessive financial reward (15-20% commission)",
+      "Urgent timeline pressure ('time is not in our favor')",
+      "Generic greeting with poor grammar and character encoding errors",
+      "Vague bank details and unverifiable claims",
+      "Request for confidentiality and 'loyalty/trust'",
+      "No legitimate business or organizational verification",
+      "Solicitation for personal banking information and upfront payments"
+    ]
+  },
+  {
+    "incident_id": "INC-009",
+    "attack_intent": "credential theft / investment fraud",
+    "email_count": 2,
+    "email_ids": [
+      125,
+      167
+    ],
+    "avg_risk_score": 85.0,
+    "max_risk_score": 85.0,
+    "combined_timeline": [
+      {
+        "stage": "urgency pressure",
+        "evidence": "tomorrow's alert, breaking news, set for price and momentum alert tomorrow, strong alert so don't miss watching this one"
+      },
+      {
+        "stage": "lure",
+        "evidence": "30% share dividend, our last recommendation took off like a rocket, positioning itself for large pie, stock radar breaking news"
+      },
+      {
+        "stage": "benign communication",
+        "evidence": "extensive company background, military advisory board details, product descriptions for combat trauma bag"
+      },
+      {
+        "stage": "malicious action",
+        "evidence": "Disclosure that publisher received $6,000 compensation for this 'paid publication' while presented as independent analysis, hidden in fine print at end"
+      }
+    ],
+    "top_indicators": [
+      "Paid promotional spam disguised as investment advice (disclosed: one million free trading shares promised as compensation)",
+      "Pump-and-dump scheme characteristics: unsolicited stock recommendation with artificial urgency",
+      "Vague sender ('sr' / 'removal services, inc.') with no legitimate credentials",
+      "Disclaimer reveals inherent conflict of interest and high risk ('many companies on verge of bankruptcy')",
+      "OTC penny stock targeting (HSTJ) with known volatility and manipulation potential",
+      "Aggressive call-to-action ('do your due diligence right now', 'don't miss watching this one')",
+      "Fake credibility through military personnel names and government budget figures",
+      "Outdated email format and spacing irregularities suggest mass distribution",
+      "Claims of past performance success to lure investors into high-risk securities",
+      "Numerous intentional typos and character spacing anomalies (pipe characters replacing letters: 'ce||', 'viacel|', 'biilion') - obfuscation technique to evade filters"
+    ]
+  },
+  {
+    "incident_id": "INC-011",
+    "attack_intent": "account takeover / credential theft / fraud",
+    "email_count": 2,
+    "email_ids": [
+      157,
+      369
+    ],
+    "avg_risk_score": 96.5,
+    "max_risk_score": 98.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Presents lucrative investment opportunity involving unclaimed deceased person's funds"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "Subject line emphasizes '(very urgent)' and mentions 6-year deadline before government seizure"
+      },
+      {
+        "stage": "credential request",
+        "evidence": "Requests recipient to 'stand in as next of kin' - requiring personal information and financial details to proceed"
+      },
+      {
+        "stage": "malicious action",
+        "evidence": "Promises sharing ratio and investment discussions contingent on recipient engagement, setting up financial commitment"
+      }
+    ],
+    "top_indicators": [
+      "Classic advance-fee/Nigerian prince scam pattern",
+      "Unsolicited financial proposal from unknown bank executive",
+      "Artificial urgency (6-year deadline, urgent in subject)",
+      "Request to impersonate deceased person's next of kin",
+      "Promise of high financial returns with minimal effort",
+      "Poor grammar and formal inconsistencies typical of mass phishing",
+      "Vague claims about 'further workings' and 'sharing ratio'",
+      "Requirement for foreign national status",
+      "No verifiable sender information or bank details",
+      "Classic Nigerian prince scam / advance-fee fraud pattern"
+    ]
+  },
+  {
+    "incident_id": "INC-004",
+    "attack_intent": "credential theft / invoice fraud / malware delivery",
+    "email_count": 1,
+    "email_ids": [
+      35
+    ],
+    "avg_risk_score": 85.0,
+    "max_risk_score": 85.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Email advertises 'Express Mail Server' software at discounted price ($275) claiming superior bulk email capabilities"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "Repeated statements: 'limited time only', 'don't hesitate, call today', 'we don't plan on repeat mailings for this product so take advantage of this opportunity'"
+      },
+      {
+        "stage": "credential request",
+        "evidence": "Requests payment via credit card, check by fax with name/phone/email, and phone/fax contact information to process orders"
+      },
+      {
+        "stage": "malicious action",
+        "evidence": "Software explicitly designed for bulk spam email distribution with 'forged headers', ability to send without proper email headers, and '100% delivery rate' claims that bypass ISP filters"
+      }
+    ],
+    "top_indicators": [
+      "Unsolicited bulk email advertisement (spam itself)",
+      "Software designed for spam/bulk email distribution with header manipulation capabilities",
+      "Claims of bypassing ISP blocks and mail server protections",
+      "Request for credit card and personal information via unsecured fax",
+      "Deceptive claims ('100% delivery rate', 'we have not heard of any person losing a dial-up account')",
+      "Suspicious removal list service offering ('60 million email addresses')",
+      "Poor grammar and formatting typical of 1990s spam emails",
+      "Aggressive urgency tactics and limited-time offers",
+      "Promotion of unauthorized mass mailing practices"
+    ]
+  },
+  {
+    "incident_id": "INC-006",
+    "attack_intent": "credential theft / unknown",
+    "email_count": 1,
+    "email_ids": [
+      44
+    ],
+    "avg_risk_score": 72.0,
+    "max_risk_score": 72.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Emotional appeal about marine science education and environmental causes to establish legitimacy and trust"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "ALL CAPS messaging 'WE NEED YOUR HELP' and 'HELP FAMS, CALL TODAY!' creates sense of urgency"
+      },
+      {
+        "stage": "credential request",
+        "evidence": "Requests email subscription via suspicious email addresses (comsat33@uol.com.mx, bgtyu88@uol.com.co) asking for telephone numbers and personal information"
+      }
+    ],
+    "top_indicators": [
+      "Suspicious email addresses used for subscription (comsat33@uol.com.mx, bgtyu88@uol.com.co) - not official FAMS domain",
+      "Encoding issues and garbled characters (\u00ef\u00bf\u00bd) suggest poor quality or spoofed email",
+      "Generic non-profit donation appeal lacks specific organizational details (no official website, no verifiable contact info)",
+      "Request for personal information (phone numbers) through unverified external email accounts",
+      "Mismatched phone number (407-949-9300 Orlando area) not correlated with provided email domains",
+      "All-caps urgency language and emotional manipulation tactics",
+      "Encouraging forwarding to others - classic phishing propagation technique"
+    ]
+  },
+  {
+    "incident_id": "INC-010",
+    "attack_intent": "unknown",
+    "email_count": 1,
+    "email_ids": [
+      141
+    ],
+    "avg_risk_score": 75.0,
+    "max_risk_score": 75.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Subject line 're: piae' with vague reference suggests reply to previous conversation to establish false legitimacy"
+      },
+      {
+        "stage": "malicious action",
+        "evidence": "Body contains obfuscated random word salad with embedded keywords like 'malicious', 'creep', 'get' suggesting potential payload or evasion technique"
+      }
+    ],
+    "top_indicators": [
+      "Random word salad body content with no coherent message",
+      "Subject line uses 're:' format to impersonate thread reply",
+      "Embedded suspicious keywords ('malicious', 'creep', 'get') mixed into gibberish",
+      "No legitimate business purpose or sender identification",
+      "Likely obfuscation technique to evade email filters",
+      "Unusual character insertions and underscores in subject"
+    ]
+  },
+  {
+    "incident_id": "INC-012",
+    "attack_intent": "credential theft / lead generation fraud",
+    "email_count": 1,
+    "email_ids": [
+      410
+    ],
+    "avg_risk_score": 72.0,
+    "max_risk_score": 72.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Attention-grabbing subject line 'Mortgage Rates Are About To Rise Cash In Now!' creates false urgency"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "'About To Rise' and 'Cash In Now!' language pressures immediate action without deliberation"
+      },
+      {
+        "stage": "credential request",
+        "evidence": "'Click Here to start saving' links to unknown destination likely designed to capture personal/financial information"
+      }
+    ],
+    "top_indicators": [
+      "Unsolicited mass mailing with urgency-inducing language",
+      "Multiple typos and grammatical errors ('quite' instead of 'quote', 'Refianance')",
+      "Generic greeting without personalization",
+      "Vague call-to-action links without clear destination URLs shown",
+      "Suspicious claim that program 'already helped thousands' without verifiable evidence",
+      "Financial/lending services commonly used in phishing campaigns",
+      "Unsubscribe link present (common in spam/phishing to appear legitimate)"
+    ]
+  },
+  {
+    "incident_id": "INC-013",
+    "attack_intent": "credential theft / investment fraud / pump-and-dump scheme",
+    "email_count": 1,
+    "email_ids": [
+      491
+    ],
+    "avg_risk_score": 92.0,
+    "max_risk_score": 92.0,
+    "combined_timeline": [
+      {
+        "stage": "lure",
+        "evidence": "Opening hook: 'hot stock tip your broker won't share' - creates false exclusivity and FOMO"
+      },
+      {
+        "stage": "urgency pressure",
+        "evidence": "'if you think so, you may not want to wait until it is too late. remember, timing your trade is critical' - artificial urgency to bypass rational decision-making"
+      },
+      {
+        "stage": "credential request / malicious action",
+        "evidence": "Implicit call to action to purchase MOGI stock; recipient directed to trading platforms where credentials/payment info required"
+      }
+    ],
+    "top_indicators": [
+      "Unsolicited investment recommendation via email",
+      "Excessive hype language: 'soaring returns,' 'skyrocket,' 'explode higher'",
+      "Microcap stock promotion (penny stock - $0.47 price)",
+      "Paid promotion disclosure buried in fine print: '$15,000 received from third party'",
+      "Artificial time pressure and FOMO tactics",
+      "Cherry-picked favorable performance data ('four of dow jones ten top performing')",
+      "Disclaimer admits 'many of these companies are on the verge of bankruptcy'",
+      "Suspicious formatting with pipes and spacing (common spam obfuscation technique)",
+      "Unregistered publisher making investment recommendations",
+      "Classic pump-and-dump scheme indicators"
+    ]
+  }
+]

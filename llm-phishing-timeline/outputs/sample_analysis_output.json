@@ -1,0 +1,25 @@
+{
+  "email_id": 8,
+  "classification": "phishing",
+  "risk_score": 20,
+  "attack_intent": "unknown",
+  "attack_timeline": [
+    {
+      "stage": "lure",
+      "evidence": "Rule-based Week 14 baseline matched phishing indicators in the email."
+    },
+    {
+      "stage": "urgency pressure",
+      "evidence": "Matched keywords include urgent and bank."
+    }
+  ],
+  "key_indicators": [
+    "urgent",
+    "bank"
+  ],
+  "recommended_actions": [
+    "Do not click links or open attachments.",
+    "Report the email to the security team for review."
+  ],
+  "short_explanation": "This is a Week 14 sample analysis generated from the rule-based baseline, not a real LLM API response."
+}

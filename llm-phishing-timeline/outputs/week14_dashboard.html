@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Week 14 Phishing Analysis Dashboard</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+    }
+    body {
+      margin: 0;
+      background: #f8fafc;
+    }
+    header {
+      padding: 28px 32px 18px;
+      border-bottom: 1px solid #dbe3ef;
+      background: #ffffff;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 28px;
+      letter-spacing: 0;
+    }
+    h2 {
+      margin: 0 0 18px;
+      font-size: 18px;
+      letter-spacing: 0;
+    }
+    p {
+      margin: 0;
+      color: #475569;
+      line-height: 1.5;
+    }
+    main {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+      padding: 22px 32px 36px;
+    }
+    .metrics {
+      grid-column: 1 / -1;
+      display: grid;
+      grid-template-columns: repeat(5, minmax(120px, 1fr));
+      gap: 14px;
+    }
+    .metric-card,
+    .panel {
+      background: #ffffff;
+      border: 1px solid #dbe3ef;
+      border-radius: 8px;
+      box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+    }
+    .metric-card {
+      padding: 16px;
+    }
+    .metric-label {
+      color: #64748b;
+      font-size: 13px;
+      margin-bottom: 8px;
+    }
+    .metric-value {
+      font-size: 28px;
+      font-weight: 700;
+    }
+    .panel {
+      padding: 18px;
+    }
+    .wide {
+      grid-column: 1 / -1;
+    }
+    .bar-row {
+      display: grid;
+      grid-template-columns: 110px 1fr 110px;
+      align-items: center;
+      gap: 12px;
+      margin: 14px 0;
+    }
+    .bar-label {
+      font-weight: 600;
+    }
+    .bar-track {
+      height: 18px;
+      overflow: hidden;
+      border-radius: 5px;
+      background: #e2e8f0;
+    }
+    .bar-fill {
+      height: 100%;
+      min-width: 2px;
+    }
+    .bar-value {
+      color: #475569;
+      font-variant-numeric: tabular-nums;
+      text-align: right;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 14px;
+    }
+    th,
+    td {
+      padding: 10px;
+      border-bottom: 1px solid #e2e8f0;
+      text-align: left;
+      vertical-align: top;
+    }
+    th {
+      color: #334155;
+      background: #f8fafc;
+      font-weight: 700;
+    }
+    @media (max-width: 860px) {
+      main,
+      .metrics {
+        grid-template-columns: 1fr;
+      }
+      .wide,
+      .metrics {
+        grid-column: auto;
+      }
+      .bar-row {
+        grid-template-columns: 1fr;
+      }
+      .bar-value {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Week 14 Phishing Analysis Dashboard</h1>
+    <p>Dataset loading, preprocessing, rule-based baseline, and prompt generation summary.</p>
+  </header>
+  <main>
+    <section class="metrics">
+      
+        <div class="metric-card">
+          <div class="metric-label">Rows</div>
+          <div class="metric-value">500</div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-label">Accuracy</div>
+          <div class="metric-value">0.518</div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-label">Precision</div>
+          <div class="metric-value">0.846</div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-label">Recall</div>
+          <div class="metric-value">0.044</div>
+        </div>
+        
+        <div class="metric-card">
+          <div class="metric-label">F1</div>
+          <div class="metric-value">0.084</div>
+        </div>
+        
+    </section>
+    
+    <section class="panel">
+      <h2>Ground Truth Label Distribution</h2>
+      
+            <div class="bar-row">
+              <div class="bar-label">phishing</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 50.0%; background: #dc2626;"></div>
+              </div>
+              <div class="bar-value">250 (50.0%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">legitimate</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 50.0%; background: #059669;"></div>
+              </div>
+              <div class="bar-value">250 (50.0%)</div>
+            </div>
+            
+    </section>
+    
+    
+    <section class="panel">
+      <h2>Rule Baseline Prediction Distribution</h2>
+      
+            <div class="bar-row">
+              <div class="bar-label">phishing</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 2.6%; background: #dc2626;"></div>
+              </div>
+              <div class="bar-value">13 (2.6%)</div>
+            </div>
+            
+            <div class="bar-row">
+              <div class="bar-label">legitimate</div>
+              <div class="bar-track">
+                <div class="bar-fill" style="width: 97.4%; background: #059669;"></div>
+              </div>
+              <div class="bar-value">487 (97.4%)</div>
+            </div>
+            
+    </section>
+    
+    
+    <section class="panel">
+      <h2>Confusion Matrix</h2>
+      <table>
+        <thead><tr><th></th><th>Predicted phishing</th><th>Predicted legitimate</th></tr></thead>
+        <tbody><tr><th>Actual phishing</th><td>11</td><td>239</td></tr><tr><th>Actual legitimate</th><td>2</td><td>248</td></tr></tbody>
+      </table>
+    </section>
+    
+    
+    <section class="panel">
+      <h2>Top Matched Keywords</h2>
+      <table>
+        <thead><tr><th>Keyword</th><th>Matches</th></tr></thead>
+        <tbody><tr><td>click here</td><td>54</td></tr><tr><td>bank</td><td>18</td></tr><tr><td>payment</td><td>8</td></tr><tr><td>limited time</td><td>8</td></tr><tr><td>urgent</td><td>7</td></tr><tr><td>verify</td><td>5</td></tr><tr><td>password</td><td>3</td></tr><tr><td>unusual activity</td><td>1</td></tr><tr><td>login</td><td>1</td></tr></tbody>
+      </table>
+    </section>
+    
+    
+    <section class="panel wide">
+      <h2>Highest Baseline Scores</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Email ID</th>
+            <th>True Label</th>
+            <th>Prediction</th>
+            <th>Score</th>
+            <th>Matched Keywords</th>
+          </tr>
+        </thead>
+        <tbody><tr><td>100</td><td>phishing</td><td>phishing</td><td>30</td><td>verify; bank; unusual activity</td></tr><tr><td>196</td><td>phishing</td><td>phishing</td><td>20</td><td>urgent; bank</td></tr><tr><td>157</td><td>phishing</td><td>phishing</td><td>20</td><td>urgent; bank</td></tr><tr><td>259</td><td>phishing</td><td>phishing</td><td>20</td><td>bank; payment</td></tr><tr><td>474</td><td>legitimate</td><td>phishing</td><td>20</td><td>password; click here</td></tr><tr><td>358</td><td>legitimate</td><td>phishing</td><td>20</td><td>password; click here</td></tr><tr><td>14</td><td>phishing</td><td>phishing</td><td>20</td><td>urgent; bank</td></tr><tr><td>329</td><td>phishing</td><td>phishing</td><td>20</td><td>password; limited time</td></tr></tbody>
+      </table>
+    </section>
+    
+  </main>
+</body>
+</html>

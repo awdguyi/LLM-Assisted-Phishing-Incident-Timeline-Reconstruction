@@ -1,0 +1,31 @@
+{
+  "total_rows": 500,
+  "label_counts": {
+    "phishing": 250,
+    "legitimate": 250
+  },
+  "prediction_counts": {
+    "phishing": 13,
+    "legitimate": 487
+  },
+  "confusion_matrix_labels": [
+    "phishing",
+    "legitimate"
+  ],
+  "confusion_matrix": [
+    [
+      11,
+      239
+    ],
+    [
+      2,
+      248
+    ]
+  ],
+  "metrics": {
+    "Accuracy": 0.518,
+    "Precision": 0.8462,
+    "Recall": 0.044,
+    "F1": 0.0837
+  }
+}

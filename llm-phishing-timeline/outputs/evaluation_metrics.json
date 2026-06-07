@@ -1,0 +1,29 @@
+{
+  "total_analyzed": 100,
+  "valid_predictions": 100,
+  "parse_error_count": 0,
+  "llm_accuracy": 0.98,
+  "llm_precision": 0.9583,
+  "llm_recall": 1.0,
+  "llm_f1": 0.9787,
+  "confusion_matrix_labels": [
+    "phishing",
+    "legitimate"
+  ],
+  "confusion_matrix": [
+    [
+      46,
+      0
+    ],
+    [
+      2,
+      52
+    ]
+  ],
+  "baseline_comparison": {
+    "emails_compared": 100,
+    "llm_accuracy": 0.98,
+    "baseline_accuracy": 0.58,
+    "llm_vs_baseline_delta": 0.4
+  }
+}
